@@ -38,13 +38,13 @@ Copy the complete `skills/brand-style-guide-generator/` folder into the destinat
 
 ### Install from a published repository
 
-Once this source tree has been published as a GitHub repository, users of the [Skills CLI](https://github.com/vercel-labs/skills) can install it with:
+Install the skill from the public repository using the [Skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
-npx skills add YOUR-ACCOUNT/brand-style-guide-generator --skill brand-style-guide-generator
+npx skills add Fluxxe-Enterprises/skills --skill brand-style-guide-generator
 ```
 
-Replace `YOUR-ACCOUNT` with the actual public account or organization. This command is an installation example, not an existing repository address.
+Open the [Example Studio sample](demo/index.html) and select **Download raw file** to try the worked example in your browser.
 
 ## Example requests
 
