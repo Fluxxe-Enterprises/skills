@@ -1,0 +1,63 @@
+{
+  "release": "1.0.0",
+  "release_date": "2026-11-27",
+  "package_name": "brand-style-guide-generator",
+  "python_runtime_tested": "3.12.14",
+  "minimum_python_syntax_checked": "3.10",
+  "skill_structure_validation": "passed",
+  "skill_description_characters": 184,
+  "automated_regressions": {
+    "passed": 13,
+    "failed": 0,
+    "runner": "tests/test_generator.py",
+    "coverage": [
+      "offline artifact generation",
+      "theme key ordering",
+      "light-only output",
+      "light print tokens",
+      "typography role colors",
+      "draft-to-final version preservation",
+      "draft labels",
+      "strict contrast enforcement",
+      "fixed secondary and accent exports",
+      "authored HTML escaping",
+      "valid local PNG embedding",
+      "invalid PNG rejection",
+      "non-rendered license notices"
+    ]
+  },
+  "synthetic_example": {
+    "generated_files": 8,
+    "measured_pairings": 76,
+    "failed_required_pairings": 0
+  },
+  "python_syntax": "passed",
+  "generated_javascript_syntax": {
+    "blocks_checked": 2,
+    "status": "passed"
+  },
+  "workflow_exercise": {
+    "status": "passed",
+    "scope": "Delegated primary choice, fixed accents, no secondary or logo, light-only, AA target; brief and deliverable planning only."
+  },
+  "visual_browser_review": "not performed; browser executable unavailable in the validation environment",
+  "pdf_export_and_pagination_review": "not performed; this release packages a skill rather than a production PDF",
+  "other_assistant_hosts": "not execution-tested; uses portable Agent Skills structure with optional vendor UI metadata",
+  "source_sha256": {
+    "SKILL.md": "6d48e60167decbbe173ee586a6944fd78de053919eabeebdbe5cea8c6f2e59db",
+    "LICENSE": "5e9fb2ac83273bdb631c21eee0c36ffbc298d99f861df94e76d5ec2ce885c8ed",
+    "VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+    "agents/openai.yaml": "a12909bdb319b8256559dfc080f80d5f94c6edda5b5443c97afc618ad37cbc33",
+    "scripts/build_guide.py": "1c30df6bf700412a5d578970fec7d8467f954f3779010895cd8e463dbffb867f",
+    "assets/guide.html": "537cd71918df3fb8160e1f13a08053d27b7905a19d632b36f7dd3bff667d34ed",
+    "assets/guide.js": "e03fecefb45a0b1aa27d688d0f849da6129ff25a4f41749d018a3ce5246674a7",
+    "assets/components.css": "8c303fcc570869b1b144a2c6b27679ccc12569257c90b1933eeee2ac137e5d50",
+    "assets/example-system.json": "452f7ac08508be95687131a46966f57caf7d77865fd38564fe0342113811b6a7",
+    "references/intake.md": "430609d27742b6fda167b8a6f074024a4b28b14ebc5c09e16829221bbd6cec77",
+    "references/data-contract.md": "962a8b2c0add085f6c6da115c78b9fd44956eff54957c21af0f7fd83b70a06d0",
+    "references/guide-art-direction.md": "85925bd84fc27a430a1947c11e8e70bb426e3faf3b91ab4959a6d6468fd9749d",
+    "references/production.md": "61b694a1398123ba066c4a99f1cc0e99524238f38abc56df3287f3261b7129bd",
+    "references/portability.md": "db3e674d4ceebb5978f1395d82737483723e4a1c74ff5ab4460fac88c5511c84"
+  },
+  "attribution_revision_verified_on": "2026-11-28"
+}
