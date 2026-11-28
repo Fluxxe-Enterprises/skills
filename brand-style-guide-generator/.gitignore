@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+example-output/
+brand-preview/
+brand-release/
