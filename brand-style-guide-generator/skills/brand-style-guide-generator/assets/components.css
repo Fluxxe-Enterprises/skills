@@ -1,0 +1,45 @@
+/* SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Fluxxe Enterprises LLC
+ */
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: var(--bg); }
+a { color: var(--link); text-decoration: underline; text-underline-offset: .18em; }
+a:visited { color: var(--link-visited); }
+a:hover { color: var(--link-hover); }
+button, input, select, textarea { font: inherit; }
+button, summary, select { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.brand-nav, .button-row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.brand-nav { margin-block: var(--space-4); }
+.brand-card { background: var(--surface); color: var(--text); padding: var(--space-6); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.brand-card h3 { margin-top: 0; }
+.brand-button { min-height: 44px; padding: var(--space-3) var(--space-4); border: 2px solid transparent; border-radius: var(--radius-md); background: var(--primary); color: var(--on-primary); font-weight: 650; }
+.brand-button:hover:not(:disabled) { background: var(--primary-hover); color: var(--on-primary-hover); }
+.brand-button:active:not(:disabled) { background: var(--primary-active); color: var(--on-primary-active); }
+.brand-button.secondary { background: var(--surface); color: var(--text); border-color: var(--border-strong); }
+.brand-button.secondary:hover:not(:disabled) { text-decoration: underline; background: var(--surface); color: var(--text); }
+.brand-button:disabled { cursor: not-allowed; background: var(--disabled); color: var(--disabled-text); }
+.brand-form { max-width: 42rem; margin-block: var(--space-6); }
+.brand-form label { display: block; margin-block: var(--space-4); }
+.brand-form input:not([type=checkbox]):not([type=radio]), .brand-form select, .brand-form textarea { display: block; width: 100%; min-height: 44px; margin-top: var(--space-2); padding: var(--space-3); border: 2px solid var(--border-strong); border-radius: var(--radius-sm); color: var(--text); background: var(--surface); }
+.brand-form input::placeholder, .brand-form textarea::placeholder { color: var(--text-muted); opacity: 1; }
+.brand-form input[aria-invalid=true] { border-color: var(--danger); }
+.brand-form input[type=checkbox], .brand-form input[type=radio] { accent-color: var(--primary); width: 20px; height: 20px; }
+.brand-form .check-label { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; }
+fieldset { border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
+.error-text { color: var(--danger); }
+.brand-alert { border: 2px solid currentColor; border-radius: var(--radius-sm); padding: var(--space-4); margin-block: var(--space-3); }
+.brand-alert.success { color: var(--success); background: var(--success-surface); }
+.brand-alert.warning { color: var(--warning); background: var(--warning-surface); }
+.brand-alert.danger { color: var(--danger); background: var(--danger-surface); }
+.brand-alert.info, .brand-badge { color: var(--info); background: var(--info-surface); }
+.brand-badge { display: inline-block; border: 1px solid currentColor; padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); }
+.brand-quote { border-inline-start: 4px solid var(--border-strong); margin-inline: 0; padding-inline-start: var(--space-4); }
+.brand-pre, .snippet { max-width: 100%; overflow-x: auto; white-space: pre; padding: var(--space-4); color: var(--text); background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
+kbd { padding: .1em .35em; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); }
+.table-wrap { max-width: 100%; overflow-x: auto; margin-block: var(--space-4); }
+table { width: 100%; border-collapse: collapse; color: var(--text); background: var(--surface); }
+caption { text-align: left; font-weight: 650; margin-bottom: var(--space-2); color: var(--text); }
+th, td { text-align: left; vertical-align: top; padding: var(--space-3); border-bottom: 1px solid var(--border-strong); }
+thead th { position: static; color: inherit; background: var(--surface); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }

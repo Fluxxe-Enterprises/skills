@@ -1,0 +1,402 @@
+{
+  "brand": "Example Studio",
+  "primary": "#3A6251",
+  "include_dark_mode": true,
+  "enforce_wcag_aa": true,
+  "version": "1.0",
+  "date": "2026-01-01",
+  "design_direction": "Balanced editorial and interface design with a muted green identity and clear neutral surfaces.",
+  "applications": [
+    "Website and dashboard UI",
+    "Print materials and documents",
+    "Apparel, signage, and vehicle graphics"
+  ],
+  "colors": {
+    "brand-primary": "#3A6251",
+    "action": "#355A49",
+    "action-hover": "#2B4B3C",
+    "action-active": "#203A2E",
+    "secondary": "#6C3CA6",
+    "accent-01": "#167D8D",
+    "neutral-50": "#F7F9FC",
+    "neutral-200": "#E5E9EF",
+    "neutral-500": "#6B7688",
+    "neutral-700": "#526078",
+    "neutral-900": "#172033",
+    "neutral-950": "#10151D"
+  },
+  "themes": {
+    "light": {
+      "bg": "#F7F9FC",
+      "surface": "#FFFFFF",
+      "text": "#172033",
+      "text-muted": "#526078",
+      "primary": "#355A49",
+      "on-primary": "#FFFFFF",
+      "primary-hover": "#2B4B3C",
+      "on-primary-hover": "#FFFFFF",
+      "primary-active": "#203A2E",
+      "on-primary-active": "#FFFFFF",
+      "link": "#355A49",
+      "link-hover": "#2B4B3C",
+      "link-visited": "#6C3CA6",
+      "border-strong": "#6B7688",
+      "focus": "#0052CC",
+      "success": "#166534",
+      "success-surface": "#EAF7EE",
+      "warning": "#7A4600",
+      "warning-surface": "#FFF6DB",
+      "danger": "#A51D2D",
+      "danger-surface": "#FFEDEF",
+      "info": "#164D9A",
+      "info-surface": "#EAF2FF",
+      "disabled": "#E5E9EF",
+      "disabled-text": "#64748B"
+    },
+    "dark": {
+      "bg": "#10151D",
+      "surface": "#151B26",
+      "text": "#F4F7FC",
+      "text-muted": "#BCC8DA",
+      "primary": "#9FCEB4",
+      "on-primary": "#14271B",
+      "primary-hover": "#B8DEC6",
+      "on-primary-hover": "#14271B",
+      "primary-active": "#D0E9D8",
+      "on-primary-active": "#14271B",
+      "link": "#9FCEB4",
+      "link-hover": "#B8DEC6",
+      "link-visited": "#C6A6FF",
+      "border-strong": "#7F8EA5",
+      "focus": "#A5C4FF",
+      "success": "#A4E0BC",
+      "success-surface": "#163526",
+      "warning": "#F1CD79",
+      "warning-surface": "#362A10",
+      "danger": "#FFB1BA",
+      "danger-surface": "#401D27",
+      "info": "#AECFFF",
+      "info-surface": "#172D4C",
+      "disabled": "#293446",
+      "disabled-text": "#A1ACC0"
+    }
+  },
+  "typography": [
+    {
+      "role": "h1",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "3rem",
+      "weight": "750",
+      "line_height": "1.1",
+      "letter_spacing": "-0.03em",
+      "color_role": "text",
+      "print_size": "28pt"
+    },
+    {
+      "role": "h2",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "2.25rem",
+      "weight": "700",
+      "line_height": "1.2",
+      "letter_spacing": "-0.025em",
+      "color_role": "text",
+      "print_size": "22pt"
+    },
+    {
+      "role": "h3",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1.75rem",
+      "weight": "700",
+      "line_height": "1.25",
+      "letter_spacing": "-0.02em",
+      "color_role": "text",
+      "print_size": "17pt"
+    },
+    {
+      "role": "h4",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1.375rem",
+      "weight": "700",
+      "line_height": "1.3",
+      "letter_spacing": "-0.01em",
+      "color_role": "text",
+      "print_size": "14pt"
+    },
+    {
+      "role": "h5",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1.125rem",
+      "weight": "700",
+      "line_height": "1.35",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "12pt"
+    },
+    {
+      "role": "h6",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1rem",
+      "weight": "700",
+      "line_height": "1.4",
+      "letter_spacing": "0.01em",
+      "color_role": "text",
+      "print_size": "11pt"
+    },
+    {
+      "role": "body",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1rem",
+      "weight": "400",
+      "line_height": "1.6",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "11pt"
+    },
+    {
+      "role": "lead",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1.25rem",
+      "weight": "400",
+      "line_height": "1.5",
+      "letter_spacing": "-0.01em",
+      "color_role": "text",
+      "print_size": "13pt"
+    },
+    {
+      "role": "label",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "0.9375rem",
+      "weight": "600",
+      "line_height": "1.4",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "10pt"
+    },
+    {
+      "role": "caption",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "0.875rem",
+      "weight": "400",
+      "line_height": "1.5",
+      "letter_spacing": "0em",
+      "color_role": "text-muted",
+      "print_size": "9pt"
+    },
+    {
+      "role": "blockquote",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1.25rem",
+      "weight": "500",
+      "line_height": "1.5",
+      "letter_spacing": "-0.01em",
+      "color_role": "text",
+      "print_size": "13pt"
+    },
+    {
+      "role": "list",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1rem",
+      "weight": "400",
+      "line_height": "1.6",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "11pt"
+    },
+    {
+      "role": "link",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "1rem",
+      "weight": "500",
+      "line_height": "1.6",
+      "letter_spacing": "0em",
+      "color_role": "link",
+      "print_size": "11pt"
+    },
+    {
+      "role": "table",
+      "family": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "size": "0.9375rem",
+      "weight": "400",
+      "line_height": "1.5",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "10pt"
+    },
+    {
+      "role": "pre",
+      "family": "ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace",
+      "size": "0.9375rem",
+      "weight": "400",
+      "line_height": "1.6",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "9pt"
+    },
+    {
+      "role": "code",
+      "family": "ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace",
+      "size": "0.9375rem",
+      "weight": "400",
+      "line_height": "1.5",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "9pt"
+    },
+    {
+      "role": "kbd",
+      "family": "ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace",
+      "size": "0.875rem",
+      "weight": "600",
+      "line_height": "1.4",
+      "letter_spacing": "0em",
+      "color_role": "text",
+      "print_size": "9pt"
+    }
+  ],
+  "spacing": {
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "6": "1.5rem",
+    "8": "2rem",
+    "12": "3rem",
+    "16": "4rem"
+  },
+  "radii": {
+    "sm": "0.25rem",
+    "md": "0.625rem",
+    "lg": "1rem"
+  },
+  "shadows": {
+    "card": "0 0.5rem 1.75rem rgb(0 0 0 / 0.08)"
+  },
+  "guidance": [
+    {
+      "title": "Identity and direction",
+      "body": [
+        "Example Studio is a fictional demonstration identity. Its muted green signature, restrained supporting colors, and neutral surfaces exercise the renderer without prescribing a palette for another brand. Replace this synthetic brief with the current user's approved direction."
+      ]
+    },
+    {
+      "title": "Color allocation",
+      "body": [
+        "Keep the exact #3A6251 signature color as an identity token. Use the separately measured action variants for functional controls and the secondary and accent tokens for supporting details. Give dense information neutral surfaces so emphasis remains clear."
+      ]
+    },
+    {
+      "title": "Typography and rhythm",
+      "body": [
+        "Use the system sans-serif stack for editorial and interface text and the monospace stack for code and keyboard examples. Set body copy at 1rem with a 1.6 line height and use the quarter-rem spacing scale to align content. Keep captions secondary in size while retaining a measured supporting-text color."
+      ]
+    },
+    {
+      "title": "Logo and document application",
+      "body": [
+        "No logo artwork is supplied for this demonstration. The plain brand name is a temporary text identifier, not an approved wordmark. For documents, use an uncluttered header, restrained signature-color rules, and generous margins; retain selectable text in exported references. Determine final logo minimum sizes from actual artwork and a legibility proof."
+      ]
+    },
+    {
+      "title": "Physical production",
+      "body": [
+        "Use physical swatches and vendor proofs to approve apparel, appliqué, signage, and wrap colors. Keep fine detail out of stitched or cut shapes and approve a sample at final size before production. The listed CMYK values are approximate unprofiled references; the intended printer, media, inks, and output profile determine production color."
+      ]
+    }
+  ],
+  "chart": {
+    "title": "Studio project mix",
+    "unit": "Projects",
+    "guidance": "Use these category colors to compare workstreams within the portfolio. Labels and counts carry the category and value.",
+    "categories": [
+      {
+        "label": "Research",
+        "value": 72,
+        "colors": {
+          "light": "#2265A8",
+          "dark": "#73B5F8"
+        }
+      },
+      {
+        "label": "Strategy",
+        "value": 61,
+        "colors": {
+          "light": "#7946A1",
+          "dark": "#CCA0F0"
+        }
+      },
+      {
+        "label": "Design",
+        "value": 55,
+        "colors": {
+          "light": "#AA3E67",
+          "dark": "#F993B9"
+        }
+      },
+      {
+        "label": "Engineering",
+        "value": 47,
+        "colors": {
+          "light": "#AC4D20",
+          "dark": "#F9A37A"
+        }
+      },
+      {
+        "label": "Content",
+        "value": 40,
+        "colors": {
+          "light": "#845D18",
+          "dark": "#EDC47A"
+        }
+      },
+      {
+        "label": "Operations",
+        "value": 34,
+        "colors": {
+          "light": "#577421",
+          "dark": "#BBD66C"
+        }
+      },
+      {
+        "label": "Partnerships",
+        "value": 28,
+        "colors": {
+          "light": "#137B6A",
+          "dark": "#6ED7BB"
+        }
+      },
+      {
+        "label": "Support",
+        "value": 19,
+        "colors": {
+          "light": "#156F8F",
+          "dark": "#73CFE8"
+        }
+      }
+    ]
+  },
+  "editorial": {
+    "screen": {
+      "kicker": "From the studio",
+      "headline": "A clearer way to share work in progress",
+      "deck": "A project note for teams turning early observations into decisions.",
+      "paragraphs": [
+        "Start with what people need to know today. Give the decision its own paragraph, link to the evidence, and name the next person who will act on it.",
+        "Use a detail or a short quote to show the tradeoff. Put dates and figures in captions so readers can find them again when the work moves forward."
+      ],
+      "quote": "A good project note makes it easy for someone else to pick up the thread.",
+      "caption": "Editorial specimen · Project notes and studio articles"
+    },
+    "print": {
+      "format": "US Letter studio brief",
+      "kicker": "Project brief",
+      "headline": "Share the work while it can still change",
+      "deck": "Use this brief to give collaborators enough context to comment before the next decision.",
+      "paragraphs": [
+        "Set the objective in a short opening paragraph and state when a decision is due. Keep the working team and approval contact together near the front of the brief.",
+        "Put supporting notes in a second column or a separate section. Keep the first spread readable at arm’s length, and leave the outer margin clear for notes."
+      ],
+      "caption": "Example Studio · Publication specimen",
+      "layout_note": "Start with a two-column body, consistent paragraph spacing, and a clear gutter. Confirm trim and margins with the printer."
+    }
+  }
+}
